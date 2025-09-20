@@ -1,0 +1,136 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: lightblue;
+    color: #002200;
+}
+
+header {
+    margin-top: 0;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 5%;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5; /*this css property that controls the stacking order of overlaping elements on a page*/
+}
+
+.logo {
+    font-size: 3rem;
+    color: #003366;
+    font-weight: 800;
+    cursor: pointer; /* is used to specify the mouse cursor to be displayed while pointing to an element*/
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+nav a {
+    font-size: 1.8rem;
+    color: #003366;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+    color: #0000FF;
+    border-bottom: 3px solid #0000FF;
+}
+
+.description{
+    margin: 25px;
+    border-radius: 5%;
+    border: 2px solid #0000FF;
+    padding: 40px;
+    text-align: center;
+    background: lightblue;
+}
+
+
+.description:hover {
+    box-shadow: 0 0 25px #0000FF,
+                0 0 50px #228B22,
+                0 0 100px #800080;
+}
+
+h1{
+    display: inline-block;
+    font-size: 2.5rem;
+    font-family: "Poppins", sans-serif;
+    color: #003366;
+}
+
+h1 {
+    border-radius: 50%;
+    padding: 20px;
+
+}
+    
+p {
+    font-size: 1.5rem;
+    font-family: "Poppins", sans-serif;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    text-align: justify;
+}
+
+h2{
+    font-size: 1.5rem;
+    font-family: "Poppins", sans-serif;
+    color: #003366;
+    display: inline;
+}
+
+h2 {
+    border-radius: 50%;
+    padding: 20px;
+
+}
+
+ul{
+    margin-top: 40px;
+    margin-bottom: 50px;
+    font-size: 1.5rem;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+}
+
+strong{
+    color: #003366;
+}
+
+footer {
+    padding: 20px 0;
+    background: rgba(0, 0, 0, 0.3);
+    color: #003366;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    text-align: center;
+    font-size: 1.6rem; 
+    line-height: 1.5; 
+    margin: 0;
+    color: #003366; 
+}

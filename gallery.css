@@ -1,0 +1,168 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: lightblue;
+    color: #002200;
+}
+
+header {
+    padding: 2rem 5%;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5; /*this css property that controls the stacking order of overlaping elements on a page*/
+}
+
+.logo {
+    font-size: 3rem;
+    color: #003366;
+    font-weight: 800;
+    cursor: pointer; /* is used to specify the mouse cursor to be displayed while pointing to an element*/
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+nav a {
+    font-size: 1.8rem;
+    color: #003366;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+    color: #003366;
+    border-bottom: 3px solid #003366;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 100%;
+    padding: 30px;
+}
+
+.gallery-item {
+    border-radius: 10%;
+    border: 2px solid  #003366;
+    padding: 10px;
+    text-align: center;
+    background: lightblue;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 0 25%  #003366;
+    margin-bottom: 10px;
+    border-radius: 10%;
+}
+
+.gallery-item:hover {
+    box-shadow: 0 0 25px  #003366,
+                0 0 50px  #003366,
+                0 0 100px  #003366;
+}
+
+h4 {
+    font-size: 2.5rem;
+    font-family: "Poppins", sans-serif;
+}
+
+p {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+@media (max-width: 1200px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 55%;
+    }
+
+    header {
+        padding: 3rem 10% 3rem;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    nav a {
+        font-size: 1.5rem;
+        margin-left: 2rem;
+    }
+
+    .logo {
+        font-size: 2.5rem;
+    }
+
+    h4 {
+        font-size: 2rem;
+    }
+
+    p {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 2rem;
+    }
+
+    nav a {
+        font-size: 1.3rem;
+        margin-left: 1.5rem;
+    }
+
+    h4 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 1.2rem;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background:  rgba(0, 0, 0, 0.3);
+    color: #003366;
+    position: absolute;
+    bottom: -900px;
+    width: 100%;
+}
+
+footer p {
+    font-size: 1.6rem;
+    line-height: 1.5; 
+    margin: 0;
+    color: #003366; 
+}

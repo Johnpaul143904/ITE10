@@ -1,0 +1,197 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: lightblue;
+    color: #002200;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 5%;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5; /*this css property that controls the stacking order of overlaping elements on a page*/
+}
+
+.logo {
+    font-size: 3rem;
+    color: #003366;
+    font-weight: 800;
+    cursor: pointer; /* is used to specify the mouse cursor to be displayed while pointing to an element*/
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+nav a {
+    font-size: 1.8rem;
+    color: #003366;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+    color: #003366;
+    border-bottom: 3px solid #003366;
+}
+
+main {
+    min-height: 100vh;
+    padding: 6rem 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.Home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    background-color: lightblue;
+}
+
+.home-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    border-radius: 10%;
+    border: 5px solid  #003366;
+    padding: 20px;
+    text-align: center;
+    background: lightblue;
+}
+
+.home-content span {
+    font-size: 2rem;
+    color: #003366;
+}
+
+.home-content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-content p {
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 600px;
+    text-align: justify;
+}
+
+.home-img img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 50%;
+    box-shadow: 0 0 25% #003366;
+    transition: 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.home-img img:hover {
+    box-shadow: 0 0 25px #003366,
+                0 0 50px #003366,
+                0 0 100px #003366;
+}
+
+.btn {
+    padding: 1rem 1.5rem;
+    background: #003366;
+    color: lightblue;
+    border-radius: 30px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    align-self: flex-start;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #003366;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 1rem 5%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    main {
+        padding: 6rem 2%;
+    }
+
+    .Home {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .home-content {
+        align-items: center;
+    }
+
+    .btn {
+        align-self: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1rem 2%;
+    }
+
+    .logo {
+        font-size: 2.5rem;
+    }
+
+    nav a {
+        font-size: 1.6rem;
+    }
+
+    .home-content h1 {
+        font-size: 4rem;
+    }
+
+    .home-content p {
+        font-size: 1.4rem;
+    }
+
+    .btn {
+        font-size: 1.3rem;
+        padding: 0.8rem 2rem;
+    }
+
+    .home-img img {
+        max-width: 300px;
+    }
+}
